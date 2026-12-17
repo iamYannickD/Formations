@@ -30,7 +30,7 @@ The points are joined in order, and the last point is joined back to the first t
 - Python 3 and [`pyautocad`](https://pypi.org/project/pyautocad/)
 
 ```bash
-pip install pyautocad
+pip install -r requirements.txt
 ```
 
 ## How to run
